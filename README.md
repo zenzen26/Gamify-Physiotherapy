@@ -13,6 +13,8 @@ A comprehensive physiotherapy application designed to help patients track their 
 - **Telehealth Appointments**: Schedule and manage virtual consultations
 - **Shop**: Purchase rehabilitation equipment and accessories
 
+For full details, please read [Project Report](https://github.com/zenzen26/Gamify-Physiotherapy/blob/main/Project%20Report.pdf)
+
 ## Tech Stack
 
 - **Frontend**: Next.js 16, TypeScript, Tailwind CSS, Shadcn UI
